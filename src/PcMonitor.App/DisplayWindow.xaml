@@ -1,0 +1,19 @@
+<Window x:Class="PcMonitor.App.DisplayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="PC Monitor — вигляд" Width="420" Height="600" MinWidth="320" MinHeight="300"
+        WindowStartupLocation="CenterScreen">
+    <DockPanel Margin="14">
+        <StackPanel DockPanel.Dock="Top">
+            <TextBlock Text="Режим" FontWeight="SemiBold" Margin="0,0,0,6" />
+            <RadioButton x:Name="CompactMode" Content="Компактний — один рядок: CPU, GPU, RAM" Margin="0,0,0,4" />
+            <RadioButton x:Name="FullMode" Content="Усі дані" Margin="0,0,0,4" />
+            <RadioButton x:Name="CustomMode" Content="Користувацький — лише вибрані пункти" />
+            <CheckBox x:Name="InlineLayout" Content="В один рядок (in line)" Margin="0,10,0,0" />
+            <Separator Margin="0,10" />
+        </StackPanel>
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel x:Name="Items" />
+        </ScrollViewer>
+    </DockPanel>
+</Window>

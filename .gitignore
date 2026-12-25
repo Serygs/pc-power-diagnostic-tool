@@ -1,0 +1,13 @@
+# Build output
+bin/
+obj/
+publish/
+out/
+AppPackages/
+layout/
+
+# IDE and user files
+.idea/
+.vs/
+*.iml
+*.user
